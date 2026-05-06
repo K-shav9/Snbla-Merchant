@@ -1,0 +1,217 @@
+/* @import '~antd/dist/antd.css'; */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "./variables.css";
+@import "./grid.css";
+@import "./auth.css";
+@import "./buttons.css";
+@import "./input.css";
+@import "./header.css";
+@import "./dashboard.css";
+@import "./card.css";
+@import "./tabs.css";
+@import "./table.css";
+@import "./comman.css";
+@import "./businessmarketing.css";
+
+
+:root {
+  --background-color: white;
+  --text-color: #101114;
+}
+
+.dark .dashboard_pages {
+  --background-color: #101114  !important;
+  --text-color: white !important;
+}
+.dark .dashboard_pagesmode {
+    display: none;
+}
+.dark .dashboard_pages .normal-mode {
+    display: none;
+}
+.dark .dashboard_pages .dark .dashboard_pagesmode {
+    display: flex;
+}
+.dark .dashboard_pages .sidebarcustom {
+    background: #10111400;
+    color: #F7F8FA !important;
+}  
+.dark .dashboard_pages .bg-white{
+    background:#131419;
+    color: #F7F8FA ;
+}
+.dark .dashboard_pages .bg-offwhite{
+    background: #191b21;
+    color: #F7F8FA;
+}
+.dark .dashboard_pages .custom-select ,.dark .dashboard_pages textarea ,.dark .dashboard_pages .plugin .ant-input-number-group-addon {
+    background: #191b21 !important;
+    border-color: #3a3e47 !important;
+    color: #F7F8FA !important;
+}
+.dark .dashboard_pages .dark .dashboard_pagesbgblack , .dark .dashboard_pages .plugin-body,
+.dark .dashboard_pages .plugin-footer {
+    background: #101114;
+}
+.dark .dashboard_pages .text-black , .dark .dashboard_pages .secondary-btn , .dark .dashboard_pages label , .dark .dashboard_pages .text-gray , .dark .dashboard_pages .plugin-body h4 , .dark .dashboard_pages .processing-info h2{ 
+    color: #F7F8FA !important;
+}
+.dark .dashboard_pages .Accountdiv ,.dark .dashboard_pages  .takla:hover ,.dark .dashboard_pages .language_sidebar .roundedbox , .dark .dark_mode_popup .ant-modal-body .ant-btn-default {
+    background: #191b21;
+    color: #F7F8FA !important;
+    border-color: #242730;
+}
+.dark .dashboard_pages select{
+    border-color: #3a3e47;
+}
+.dark .dashboard_pages .sidebarcustom a {
+    background: transparent;
+    color: #F7F8FA;
+}
+.dark .dashboard_pages .parnersigned {
+    border: 1px solid #3A3E47;
+    background: #191B21;
+}
+.dark .dashboard_pages .parnersigned .text-blue {
+    color: #474df4;
+}
+.dark .dashboard_pages .sidebarcustom {
+    border-right: 1px solid #3a3e47;
+}
+.dark .dashboard_pages select , .dark .dashboard_pages .bg-offblack {
+    background: #191b21;
+}
+.dark .dashboard_pages .bg-lightblue{
+    background: #17184f;
+}
+.dark .dashboard_pages .takla span , .dark .dashboard_pages .ant-form-item-label label ,
+.dark .dashboard_pages .modal-bg-light .ant-modal-confirm-title,
+.dark .dashboard_pages .modal-bg-light .ant-modal-confirm-content{
+    color: #F7F8FA !important;
+}
+.dark .dashboard_pages header nav > div a {
+    color: #C9CCD1;
+}
+.dark .dashboard_pages .bg-bggray {
+    background: #191b21;
+}
+.dark .dashboard_pages .webtopdark {
+    /* background: url(../assets/img/bg-forwebsection.png) no-repeat!important; */
+}
+.dark .dashboard_pages .card_wallet .text-gray{
+color: #ffffffc9 !important
+}
+.dark .dashboard_pages .sidebarcustom nav a  svg path ,.dark .dashboard_pages a.logo svg path , .dark .dashboard_pages tspan  {
+    fill: #C9CCD1;
+}
+.dark .dashboard_pages .boottomfooter svg path{
+    fill: #C9CCD1;
+}
+.dark .dashboard_pages p , .dark .dashboard_pages footer p, .dark .dashboard_pages footer a,
+.dark .dashboard_pages footer h3 , .dark .dashboard_pages footer button , .dark .dashboard_pages .plugin-footer p , .dark .dashboard_pages .goal-text h3 ,.dark .dashboard_pages p.text-withsmall span{
+    color: #c9ccd1;
+}
+.dark .dashboard_pages .border-t {
+    border-color: #242730;
+}
+.dark .dashboard_pages .sidebarcustom a.text-blue {
+    background: #17184f;
+    color: #474df4;
+}
+.dark .dashboard_pages .sidebarcustom a.text-blue svg path{
+    fill: #474df4;
+}
+.dark .dashboard_pages .toglebtn , .dark .dashboard_pages .ammount.toglebtn , .dark .dashboard_pages .goal-badge {
+    background: #022c22;
+    color: #6ee7b7;
+    border-color: #047857;
+}
+.dark .dashboard_pages .toglebtn input {
+    background: transparent !important;
+}
+.dark .dashboard_pages .dark .dashboard_pagesbgblue{
+        border-color: #0369A1;
+        background:  #0C4A6E !important;
+}
+.dark .dashboard_pages .active-bar {
+    background: #D1D5DE !important;
+}
+.dark .dashboard_pages .dashboard_card .ant-card>* {
+    color: #F7F8FA;
+    border-color: #3a3e47 !important;
+    stroke : #F7F8FA;
+}
+.dark .dashboard_pages img.headset , .dark .dashboard_pages .riyal_icon , .dark .dashboard_pages .goal-icon img {
+    filter: brightness(0) invert(1);
+}
+.dark .dashboard_pages .plugin-body span.ant-upload button.ant-btn-default,.dark .dashboard_pages :where(.css-dev-only-do-not-override-161f05s).ant-input-outlined , .dark .dashboard_pages .modal-bg-light ,.dark .dashboard_pages .dashboard_card .ant-card ,.dark .dashboard_pages input ,.dark .dashboard_pages .plugin-body .ant-input-number, .dark .dashboard_pages button.ant-btn-default:hover,.dark .dashboard_pages a.primary-btn , .dark .dashboard_pages .dark .dashboard_pages button.ant-btn-default, .dark .dashboard_pages :where(.css-dev-only-do-not-override-161f05s).ant-input-outlined:hover , .dark .dashboard_pages .react-tel-input .form-control , .dark .dashboard_pages :where(.css-dev-only-do-not-override-161f05s).ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector{
+    background: #191b21 !important;
+    border-color: #3a3e47 !important;
+    color: #F7F8FA !important;
+}
+.dark .dashboard_pages .ammount {
+    background: #191b21;
+    border-color: #3a3e47 ;
+    color: #F7F8FA ;
+}
+.dark .dashboard_pages .card_wallet{
+    border: 1px solid;
+    border-color: #3a3e47;
+}
+.dark .dashboard_pages .bg-tablebordercolor{
+    background: #242730;
+}
+.dark .dashboard_pages .card_wallet .logoimg {
+    background: #C9CCD1;
+}
+.dark .dashboard_pages .border-bordercolor  , .dark .dashboard_pages .border-borderlight , .dark .dashboard_pages .border-tablebordercolor{
+    border-color: #3a3e47;
+}
+.dark .dashboard_pages .sidebarcustom .darkmodeatag > a svg path {
+    fill: #91959c;
+}
+.dark .dashboard_pages path[fill="black"] {
+    fill: #C9CCD1;
+}
+.dark .dashboard_pages .sidebarcustom .darkmodeatag:hover > a svg path {
+    fill: #C9CCD1;
+}
+.dark .dashboard_pages .sidebarcustom .darkmodeatag:hover , .dark .dashboard_pages .language_sidebar .roundedbox a:hover {
+    background: #292b31;
+}
+.language_sidebar a {
+    display: flex;
+}
+.nav_for_web a.active ,.nav_for_web a:hover{
+    color: #474df4;
+}
+.dark .dark_mode_popup .ant-modal-body {
+    background: #191b21;
+    border-radius: 10px;
+    color: #C9CCD1;
+}
+.dark .dark_mode_popup span.ant-modal-confirm-title ,.dark .dark_mode_popup .ant-modal-confirm-content { 
+    color: #C9CCD1;
+}
+
+.dark .dashboard_pages .sidebarcustom .darkmodeatag:hover>a svg path, .dark .dashboard_pages path[fill=black] {
+    fill: #c9ccd1;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+
+@import "./responsive.css";
+body{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Poppins", system-ui;
+    font-style: normal;
+    scroll-behavior: smooth;
+    overflow: auto; /* Disable scrolling */
+    /* background-color: #f9f9f9; */
+}
